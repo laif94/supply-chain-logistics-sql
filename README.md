@@ -35,4 +35,5 @@ Para replicar este análisis en su entorno local:
 * El **Diccionario de Datos** detallado con las definiciones de cada métrica se encuentra en: [`docs/diccionario_datos.md`](./docs/diccionario_datos.md).
 
 ---
-**Desarrollado por:** Leo - Ingeniero Civil Industrial.
+
+**Desarrollado por:** Leopoldo Ibarra - Ingeniero Civil Industrial - Especialista en Análisis de Datos y Control de Gestión.
